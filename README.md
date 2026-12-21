@@ -2,7 +2,7 @@
 
 # Hi, I'm Loris Boiteux 👋
 
-**Senior Java & Open Source Engineer at [@yupiik](https://github.com/yupiik) · Contributor to [Apache Camel](https://camel.apache.org/) · Founder of [@fuzzyforge](https://github.com/fuzzyforge)**
+**Senior Java & Open Source Engineer at [@yupiik](https://github.com/yupiik) · Contributor to [Apache](https://www.apache.org/) · Founder of [@fuzzyforge](https://github.com/fuzzyforge)**
 
 *Building fast, lightweight JVM backends, clean integration pipelines, and self-hosted open-source tools — from Montpellier, France.*
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 🐪 Open Source & Apache Contributions
+## 🌍 Open Source & Apache Contributions
 
 I actively contribute to the **Apache Software Foundation** ecosystem and build software around the lightweight JVM stack:
 
