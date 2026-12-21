@@ -62,4 +62,4 @@ I actively contribute to the **Apache Software Foundation** ecosystem and build 
 
 ## 🎸 Off the keyboard
 
-Self-hosting geek running full multi-arch stacks on a **Raspberry Pi**, digging through **vinyl records**, **sci-fi / BD shelves**, and fuzz-drenched **doom & stoner metal** riffs *(hence the name **FuzzyForge** 🤘)*.
+Musician playing **guitar, bass & keyboards**, avid **reader** (sci-fi, novels, BD & comics), **vinyl** digger, and **metal** fan across the spectrum (with a soft spot for fuzz-drenched doom & stoner — hence **FuzzyForge** 🤘). Also a self-hosting geek running full multi-arch stacks on a **Raspberry Pi**.
