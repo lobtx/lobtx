@@ -40,7 +40,7 @@ I actively contribute to the **Apache Software Foundation** ecosystem and build 
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[📚 Katalog](https://github.com/fuzzyforge/katalog)** | Self-hosted, multi-media personal library manager (books, BD, comics, CDs, vinyls) with camera barcode scanning, Shop Mode, progressive multi-source search & autocomplete, series gap detector, cross-media pairings & Anti-Spoiler shareable wishlists. Runs in **~488 MB RAM** on a **Raspberry Pi 3 B+**. | Java 21 · Yupiik Fusion 1.3 · Apache Camel 4.24 · PostgreSQL 16 · React 19 PWA · OIDC Passkeys · Docker Multi-Arch · [Docs](https://fuzzyforge.github.io/katalog/) |
+| **[📚 Katalog](https://github.com/fuzzyforge/katalog)** | Self-hosted, multi-media personal library manager (books, BD, comics, CDs, vinyls) with camera barcode scanning, Shop Mode, progressive multi-source search & autocomplete, series gap detector, cross-media pairings & Anti-Spoiler shareable wishlists. Runs in **~488 MB RAM** on a **Raspberry Pi 3 B+**. | Java 21 · Yupiik Fusion 1.3 · Apache Camel 4.24 · PostgreSQL 16 · React 19 PWA · OIDC Passkeys · Docker Multi-Arch · [Docs](https://katalog.fuzzyforge.org/) |
 
 ---
 
