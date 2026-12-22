@@ -9,7 +9,7 @@
 <p>
   <a href="https://www.linkedin.com/in/loris-boiteux-05bb9b36/"><img src="https://img.shields.io/badge/LinkedIn-Loris_Boiteux-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/fuzzyforge"><img src="https://img.shields.io/badge/Org-FuzzyForge-f59e0b?style=flat-square&logo=github&logoColor=18181b" alt="FuzzyForge" /></a>
-  <!-- APACHE-BADGE-START --><a href="https://github.com/pulls?q=is%3Apr+author%3Alobtx+org%3Aapache+is%3Amerged"><img src="https://img.shields.io/badge/Apache_PRs-25_Merged-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache Merged PRs" /></a><!-- APACHE-BADGE-END -->
+  <!-- APACHE-BADGE-START --><a href="https://github.com/pulls?q=is%3Apr+author%3Alobtx+org%3Aapache+is%3Amerged"><img src="https://img.shields.io/badge/Apache_PRs-27_Merged-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache Merged PRs" /></a><!-- APACHE-BADGE-END -->
 </p>
 
 </div>
@@ -27,11 +27,11 @@ I actively contribute to the **Apache Software Foundation** ecosystem and build 
 ### Latest merged Apache PRs
 
 <!-- APACHE-PRS-START -->
+- [`apache/camel#32303`](https://github.com/apache/camel/pull/32303) — CAMEL-21356: Javadoc compliance with doclint in camel-smb *(2026-12-21)*
+- [`apache/camel#32292`](https://github.com/apache/camel/pull/32292) — CAMEL-21356: Javadoc compliance with doclint in camel-file, camel-bean and camel-xslt *(2026-12-21)*
 - [`apache/camel#32221`](https://github.com/apache/camel/pull/32221) — CAMEL-21356: Javadoc compliance with doclint in camel-sanitizer and camel-chaos *(2026-12-20)*
 - [`apache/camel#32198`](https://github.com/apache/camel/pull/32198) — CAMEL-21356: Javadoc compliance with doclint in test-infra modules *(2026-12-19)*
 - [`apache/camel#32170`](https://github.com/apache/camel/pull/32170) — CAMEL-21356: Javadoc compliance with doclint in dsl modules *(2026-12-18)*
-- [`apache/camel#32167`](https://github.com/apache/camel/pull/32167) — CAMEL-21356: Javadoc compliance with doclint in camel-catalog-maven and camel-route-parser *(2026-12-18)*
-- [`apache/camel#32067`](https://github.com/apache/camel/pull/32067) — CAMEL-27103: camel-main - typeConverterStatisticsEnabled tells what the statistics really do *(2026-12-17)*
 <!-- APACHE-PRS-END -->
 
 ---
